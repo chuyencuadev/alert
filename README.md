@@ -1,3 +1,5 @@
+
+
 Source code của câu chuyện [https://chuyencuadev.com/59e37c6c200799393e6c0743](https://chuyencuadev.com/59e37c6c200799393e6c0743)
 
 ## Cách cài đặt
@@ -10,3 +12,5 @@ cd nodejs
 npm install
 node index.js
 ```
+
+Lưu ý: cần thay `localhost` trong `Setting.COMMAND_API` thành IP của máy tính để điện thoại gọi được server.
